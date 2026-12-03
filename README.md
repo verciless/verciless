@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/341e334f-b788-4e81-8b5e-c5528675b47a" width="300">
-</p>
+<img src="https://github.com/user-attachments/assets/dea9125b-ff86-4ce1-aa45-32af06f54492" width="300"> </p>
+
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/c5bbbafd-7c13-42f9-9809-b920f3fa035c" width="400">
@@ -33,7 +33,7 @@ $\color{#6b6796}{\textsf{  ◜     ˚𝜗℘ ꒱ ׁ  .⠀ 𝒕𝒉𝒆𝒚'𝒓�
 </p>
 
   <p align="center">
-<img src="https://komarev.com/ghpvc/?username=verciless&label=____________+⸝⸝+𝒂+𝒄𝒂𝒓𝒐𝒖𝒔𝒆𝒍+𝒐𝒇+𝒅𝒓𝒆𝒂𝒎𝒔+♡+୧+____________&color=e08daf" >
+<img src="https://komarev.com/ghpvc/?username=verciless&label=____________+⸝⸝+𝒂+𝒄𝒂𝒓𝒐𝒖𝒔𝒆𝒍+𝒐𝒇+𝒅𝒓𝒆𝒂𝒎𝒔+♡+୧+____________&color=e08daf">
   </p>
 
 <p align="center">
