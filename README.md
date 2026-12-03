@@ -1,4 +1,7 @@
 
+ <p align="center">
+<img src="https://github.com/user-attachments/assets/dea9125b-ff86-4ce1-aa45-32af06f54492" width="300"> </p>
+
 <p align="center">
 <img src="https://github.com/user-attachments/assets/17ce8d30-58f5-4ce5-ace2-4ed341bc8098">
 </p>
@@ -41,6 +44,3 @@ $\color{#6b6796}{\textsf{  ◜     ˚𝜗℘ ꒱ ׁ  .⠀ 𝒕𝒉𝒆𝒚'𝒓�
 <p align="center">
 <img src="https://github.com/user-attachments/assets/0d00c1d7-76e2-4516-9e96-2d1fb394adba">
 </p>
-
- <p align="center">
-<img src="https://github.com/user-attachments/assets/dea9125b-ff86-4ce1-aa45-32af06f54492" width="250"> </p>
