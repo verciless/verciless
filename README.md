@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/066cae0a-e674-469a-ab44-e39d4dd30d2c" width="250">
+<img src="https://github.com/user-attachments/assets/066cae0a-e674-469a-ab44-e39d4dd30d2c" width="280">
 
 
 <p align="center">
@@ -38,11 +38,8 @@ $\color{#6b6796}{\textsf{  ◜     ˚𝜗℘ ꒱ ׁ  .⠀ 𝒕𝒉𝒆𝒚'𝒓�
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3ee63e08-79a3-4e9b-9fa8-298148a43f21" width="700"> </p>
+  <p align="center">
+<img src="https://github.com/user-attachments/assets/dea9125b-ff86-4ce1-aa45-32af06f54492" width="300"> </p>
 <p align="center">
 <img src="https://github.com/user-attachments/assets/0d00c1d7-76e2-4516-9e96-2d1fb394adba">
 </p>
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/dea9125b-ff86-4ce1-aa45-32af06f54492" width="300"> </p>
-
-
