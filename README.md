@@ -1,6 +1,6 @@
 
  <p align="center">
-<img src="https://github.com/user-attachments/assets/dea9125b-ff86-4ce1-aa45-32af06f54492" width="300"> </p>
+<img src="https://github.com/user-attachments/assets/dea9125b-ff86-4ce1-aa45-32af06f54492" width="200"> </p>
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/17ce8d30-58f5-4ce5-ace2-4ed341bc8098">
