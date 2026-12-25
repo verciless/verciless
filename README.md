@@ -1,5 +1,5 @@
 <p align="left">
-  if u like Rodimus or Megatron, or both... buy this... 🥺 </p>
+  if u like Rodimus or Megatron, or both... buy this... 🥺 I bought it and it's so cute so I think more people should know about it oke? </p>
 https://xpersonatoy.com/products/pre-ordermegarod-mini-model?_pos=6&_sid=2c41430e8&_ss=r
 
 <p align="center">
