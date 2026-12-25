@@ -1,4 +1,6 @@
-
+<p align="left">
+  if u like Rodimus or Megatron, or both... buy this... 🥺 </p>
+https://xpersonatoy.com/products/pre-ordermegarod-mini-model?_pos=6&_sid=2c41430e8&_ss=r
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/17ce8d30-58f5-4ce5-ace2-4ed341bc8098">
